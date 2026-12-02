@@ -1,1 +1,67 @@
-<p>layout works!</p>
+<div class="app-shell">
+  <aside class="sidebar" aria-label="Main navigation">
+    <a class="brand" href="#dashboard" aria-label="PeopleFirst home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <path d="M7 17.5 13 23l12-14" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M16 3.5a12.5 12.5 0 1 0 12.5 12.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+        </svg>
+      </span>
+      <span>PeopleFirst</span>
+    </a>
+
+    <p class="nav-caption">WORKSPACE</p>
+    <nav class="side-nav">
+      <a class="active" href="#dashboard" aria-current="page">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5" /><rect x="13.5" y="3.5" width="7" height="7" rx="1.5" /><rect x="3.5" y="13.5" width="7" height="7" rx="1.5" /><rect x="13.5" y="13.5" width="7" height="7" rx="1.5" /></svg>
+        <span>Dashboard</span>
+      </a>
+      <a href="#employees">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="9" cy="8" r="3.25" /><path d="M3.5 19c.4-3 2.4-4.75 5.5-4.75s5.1 1.75 5.5 4.75M16 5.25a3.25 3.25 0 0 1 0 6.5M17 14.5c2.1.55 3.25 2.05 3.5 4.5" /></svg>
+        <span>Employees</span>
+      </a>
+      <a href="#projects">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3.5 7.5h7l2 2h8v9a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2v-11Z" /><path d="M3.5 7.5v-2a2 2 0 0 1 2-2h4l2 2h4" /></svg>
+        <span>Projects</span>
+      </a>
+      <a href="#assignments">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2" /><path d="m8 12 2.5 2.5L16.5 9M8 7.5h2" /></svg>
+        <span>Assignments</span>
+      </a>
+      <a href="#master-data">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z" /><path d="M4 6v14.5M8 7h8M8 11h8" /></svg>
+        <span>Master data</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span>People operations</span>
+    </div>
+  </aside>
+
+  <div class="main-panel">
+    <header class="topbar">
+      <button class="toggle-button" type="button" aria-label="Toggle sidebar">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+      </button>
+
+      <div class="topbar-spacer"></div>
+      <div class="user-profile">
+        <span class="user-avatar" aria-hidden="true">AM</span>
+        <span class="user-details">
+          <span class="user-label">SIGNED IN AS</span>
+          <strong>Alex Morgan</strong>
+        </span>
+      </div>
+      <a class="login-button" href="#login">Login</a>
+      <button class="logout-button" type="button">Log off</button>
+    </header>
+
+    <main class="page-content">
+      <p class="page-eyebrow">WORKSPACE</p>
+      <h1>Dashboard</h1>
+      <p class="page-description">Welcome back, Alex. Here’s your team workspace.</p>
+    </main>
+  </div>
+</div>
